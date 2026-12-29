@@ -2,9 +2,9 @@
 
 Помогает разобраться, что происходило в игре или на рабочем столе в момент рывка. Показывает нагрузку на процессор, видеокарту и память, отклик диска и процессы рядом с пиком.
 
-**[Скачать spectātor 3.12.3 Beta · Windows 10 и 11 x64 · 9,5 МБ](https://github.com/ambientcreator/pulse-releases/releases/download/v3.12.3/Pulse-Setup-3.12.3.msi)**
+**[Скачать spectātor 3.12.4 Beta · Windows 10 и 11 x64 · 9,5 МБ](https://github.com/ambientcreator/pulse-releases/releases/download/v3.12.4/Pulse-Setup-3.12.4.msi)**
 
-[Что изменилось](https://github.com/ambientcreator/pulse-releases/releases/tag/v3.12.3) · [Все выпуски](https://github.com/ambientcreator/pulse-releases/releases)
+[Что изменилось](https://github.com/ambientcreator/pulse-releases/releases/tag/v3.12.4) · [Все выпуски](https://github.com/ambientcreator/pulse-releases/releases)
 
 ## Если приложение уже установлено
 
@@ -12,7 +12,7 @@
 
 ## Первая установка
 
-1. Скачайте MSI по ссылке выше. Имя файла `Pulse-Setup-3.12.3.msi` сохранено для совместимости со встроенными обновлениями. Для загрузки не нужен аккаунт GitHub.
+1. Скачайте MSI по ссылке выше. Имя файла `Pulse-Setup-3.12.4.msi` сохранено для совместимости со встроенными обновлениями. Для загрузки не нужен аккаунт GitHub.
 2. Запустите установщик и откройте **spectator** из меню «Пуск». У сборки нет подписи Windows Authenticode. Если Windows блокирует установку, сообщите разработчику и оставьте защиту включённой.
 3. Для получения новых тестовых версий выберите **Beta** в разделе **Настройки → Обновления**. Приложение проверяет обновления при запуске и раз в 6 часов. Файлы `.sig` и `beta.json` отдельно скачивать не требуется.
 
